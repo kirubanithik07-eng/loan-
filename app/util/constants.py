@@ -1,0 +1,31 @@
+from enum import Enum
+
+
+class LoanStatus(str, Enum):
+    DRAFT = "DRAFT"
+    SUBMITTED = "SUBMITTED"
+    UNDER_REVIEW = "UNDER_REVIEW"
+    APPROVED = "APPROVED"
+    REJECTED = "REJECTED"
+    DISBURSED = "DISBURSED"
+    CLOSED = "CLOSED"
+
+
+class EMIStatus(str, Enum):
+    PENDING = "PENDING"
+    PAID = "PAID"
+    PARTIAL = "PARTIAL"
+    OVERDUE = "OVERDUE"
+
+
+class UserRole(str, Enum):
+    ADMIN = "ADMIN"
+    LOAN_OFFICER = "LOAN_OFFICER"
+    CUSTOMER = "CUSTOMER"
+
+
+MIN_LOAN_AMOUNT = 10000
+
+MAX_LOAN_AMOUNT = 5000000
+
+DEFAULT_PENALTY_PERCENT = 2
